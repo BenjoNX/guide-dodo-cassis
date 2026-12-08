@@ -760,6 +760,20 @@ section {
     box-shadow: 0 12px 40px rgba(28, 62, 92, 0.08);
 }
 
+/* Photo across the top of an activity card: the negative margins cancel the 2rem padding of the
+   card, height: auto lets the 16:9 ratio win over the width / height attributes of the image */
+.partner-card__photo {
+    display: block;
+    width: calc(100% + 4rem);
+    max-width: none;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: -2rem -2rem 1.5rem;
+    /* Radius of the card minus its 1px border */
+    border-radius: 15px 15px 0 0;
+}
+
 .partner-card__header {
     display: flex;
     align-items: flex-start;
